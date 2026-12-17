@@ -1,0 +1,16 @@
+# Rahasia & kredensial — JANGAN PERNAH masuk GitHub
+.env
+.env.local
+.env.*.local
+
+# Python environment & cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Output checkpoint & hasil sementara
+output/
+kg_result_*.json
+*.log
